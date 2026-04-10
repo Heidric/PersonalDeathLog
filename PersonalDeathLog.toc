@@ -1,0 +1,9 @@
+## Interface: 11200
+## Title: Personal Death Log
+## Notes: Captures the last few seconds of personal combat log and shows it on death.
+## Author: Ravenhost
+## Version: 0.2.0
+## SavedVariables: PersonalDeathLogDB
+
+Core.lua
+UI.lua
